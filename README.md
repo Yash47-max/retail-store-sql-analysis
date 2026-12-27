@@ -1,5 +1,3 @@
-![Retail Store SQL Analysis](assets/project-thumbnail.png)
-
 # Retail Store E-Commerce Database Analysis using MySQL
 
 ## Project Overview
